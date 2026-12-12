@@ -8,18 +8,18 @@ const wallets = [
 			"The first NEAR wallet with post-quantum keys. Self-custodial on web, Chrome extension, iOS and Android, with Ledger support, staking, swaps and cross-chain bridging via NEAR Intents.",
 	},
 	{
-		name: "NEAR Mobile",
-		icon: "/near-mobile.png",
-		url: "https://nearmobile.app/",
-		description:
-			"A self-custodial iOS and Android wallet for NEAR, staking and gasless cross-chain swaps powered by NEAR Intents.",
-	},
-	{
 		name: "Hot Wallet",
 		icon: "/hot.png",
 		url: "https://t.me/herewalletbot/app?startapp=21384415",
 		description:
 			"HOT Wallet is a mobile and browser extension wallet that unlocks and unifies NEAR with other blockchains",
+	},
+	{
+		name: "NEAR Mobile",
+		icon: "/near-mobile.png",
+		url: "https://nearmobile.app/",
+		description:
+			"A self-custodial iOS and Android wallet for NEAR, staking and gasless cross-chain swaps powered by NEAR Intents.",
 	},
 	{
 		name: "Ethereum Wallet",
