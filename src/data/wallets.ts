@@ -5,7 +5,7 @@ const wallets = [
 		icon: "/meteor.png",
 		url: "https://meteorwallet.app/",
 		description:
-			"The first NEAR wallet with post-quantum keys. Self-custodial on web, Chrome extension, iOS and Android, with Ledger support, staking, swaps and cross-chain bridging via NEAR Intents.",
+			"Meteor Wallet is the first NEAR wallet with post-quantum keys. Self-custodial on web, Chrome extension, iOS and Android, with Ledger support, staking, swaps and cross-chain bridging via NEAR Intents.",
 	},
 	{
 		name: "Hot Wallet",
