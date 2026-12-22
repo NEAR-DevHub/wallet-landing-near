@@ -5,7 +5,7 @@ const wallets = [
 		icon: "/near-mobile.png",
 		url: "https://nearmobile.app/",
 		description:
-			"A self-custodial wallet for NEAR on iOS, Android and Chrome extension, with staking and gasless cross-chain swaps powered by NEAR Intents.",
+			"A self-custodial wallet for NEAR on iOS, Android and Chrome extension, with post-quantum vaults, Ledger support, staking and gasless cross-chain swaps powered by NEAR Intents.",
 	},
 	{
 		name: "Meteor Wallet",
